@@ -6,7 +6,7 @@
 4. Edit ```id``` attribute in ```svg``` element. The ```id``` (name) of an icon must be unique. 
 5. Append svg icon into **TTF** font using FontForge.
 6. Append the item to a JSON list and fill required values.
-7. Run build tool ```node src/app.js```
+7. Run build tool ```cd src | node app.js```
 8. Push to GitHub
 
 # Space in font reserved for mapkeyicons
