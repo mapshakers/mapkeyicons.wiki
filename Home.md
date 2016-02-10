@@ -8,3 +8,6 @@
 6. Append the item to a JSON list and fill required values.
 7. Run build tool ```node src/app.js```
 8. Push to GitHub
+
+# Space in font reserved for mapkeyicons
+```U+E000 -> U+F8FF```
